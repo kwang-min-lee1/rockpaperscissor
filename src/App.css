@@ -1,13 +1,28 @@
 .box{
   border: 1px solid black;
   width: 500px;
+  height: 600px;
 }
 
 .item-img{
   width: 400px;
+  height: 300px;
 }
 
 .main{
   display: flex;  /*가로정렬*/
   justify-content: center; /*가운데 위치*/
+}
+
+/* 결과에 따라 다른 테투리 색 보여주기*/
+.win{
+  border: 10px solid green; color: green;
+}
+
+.lose{
+  border: 10px solid red; color: red;
+}
+
+.tie{
+  border: 10px solid black; color: black;
 }
